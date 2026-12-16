@@ -146,10 +146,18 @@ const Footer = () => {
                 <span className="relative z-10">Privacy Policy</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
-                <span className="relative z-10">Terms of Service</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+              <Tooltip text="By using this portal you agree to provide accurate information, use the platform lawfully, and not misuse job listings or applicant data. Accounts may be suspended for violations.">
+                {(tooltipId) => (
+                  <span
+                    tabIndex={0}
+                    aria-describedby={tooltipId}
+                    className="group relative cursor-help hover:text-white focus-visible:text-white focus-visible:outline-none transition-colors duration-300"
+                  >
+                    <span className="relative z-10">Terms of Service</span>
+                    <div className="absolute -inset-2 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300"></div>
+                  </span>
+                )}
+              </Tooltip>
               <Tooltip text="We use essential cookies to keep you signed in and remember your theme preference. We don't use advertising or tracking cookies.">
                 {(tooltipId) => (
                   <span
