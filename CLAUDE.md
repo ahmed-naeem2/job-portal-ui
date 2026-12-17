@@ -59,7 +59,7 @@ style/mobile-job-card-spacing          # Visual/style changes
 
 ### Commit Messages
 
-Follow **Conventional Commits**:
+Follow **Conventional. Commits**:
 
 ```
 feat: add saved jobs count to navbar
