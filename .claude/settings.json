@@ -1,4 +1,8 @@
 {
+  "statusLine": {
+    "type": "command",
+    "command": "bash .claude/statusline.sh"
+  },
   "enabledPlugins": {
     "commit-commands@anthropic-plugin-directory": true
   }
